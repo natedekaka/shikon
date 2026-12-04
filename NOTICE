@@ -1,0 +1,20 @@
+Shikon
+Copyright (c) 2026 natedekaka
+
+This work is a modified version of Urushi:
+  https://github.com/itscallssh/omarchy-urushi-theme
+  Copyright (c) 2026 Saman Shirdel
+  Licensed under the MIT License. See LICENSE.
+
+The original background artwork and animations are by Saman Shirdel.
+Shikon recolours them and adds a new palette, shell colours and Hyprland
+border.
+
+Changes in Shikon:
+- Palette re-cut from vermilion and gold to shikon violet and silver.
+- Hyprland active and inactive border recoloured.
+- Shell launcher, menu and lock card colours recoloured.
+- Background stills and intro/loop videos colour-graded to violet and silver.
+- README and preview regenerated.
+
+Shikon is not endorsed by the original author.

@@ -1,0 +1,38 @@
+# Shikon: Urushi's twin. Black-violet lacquer, shikon purple,
+# and silver leaf (ginpun) where Urushi had gold.
+# Derived from Urushi (c) 2026 Saman Shirdel, MIT. See LICENSE and NOTICE.
+mode = "dark"
+
+accent = "#8b5cf6"
+selection = "#2a1e40"
+muted = "#7d738c"
+
+background = "#0d0a12"
+dark_background = "#090710"
+darker_background = "#06040a"
+lighter_background = "#181222"
+
+foreground = "#e8e3f0"
+dark_foreground = "#a89fba"
+light_foreground = "#f2eef8"
+bright_foreground = "#faf7ff"
+
+red = "#e0607a"
+yellow = "#c9b47a"
+orange = "#d98a5f"
+green = "#7fb08a"
+cyan = "#7fc4c9"
+blue = "#7d9ce8"
+magenta = "#c084fc"
+brown = "#9a7f8f"
+
+bright_red = "#f08aa0"
+bright_yellow = "#e0cd94"
+bright_green = "#9ac9a6"
+bright_cyan = "#a3dfe2"
+bright_blue = "#a8bdf5"
+bright_magenta = "#d8a8ff"
+
+# Silver leaf into shikon violet and back, so the edge turns without a seam.
+hyprland_active_border = "rgba(d8dae5ff) rgba(8b5cf6ff) rgba(6d28d9ff) rgba(312e81ff) rgba(6d28d9ff) rgba(d8dae5ff) 45deg"
+hyprland_inactive_border = "rgba(2a2438cc) rgba(4c1d95cc) 45deg"

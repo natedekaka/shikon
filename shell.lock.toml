@@ -1,0 +1,12 @@
+# Shikon: a lacquer card whose border turns to silver leaf as you type.
+background       = "#090710"
+background-alpha = 0.82
+text             = "#f2eef8"
+placeholder      = "#928a9f"
+text-error       = "#f08aa0"
+border           = "rgba(2a2438ff) rgba(7d738cff) 45deg"
+border-active    = "rgba(d8dae5ff) rgba(8b5cf6ff) rgba(6d28d9ff) rgba(312e81ff) rgba(6d28d9ff) rgba(d8dae5ff) 45deg"
+border-error     = "#f08aa0"
+border-alpha     = 1.0
+selection        = "#8b5cf6"
+selection-alpha  = 0.45

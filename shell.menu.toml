@@ -1,0 +1,13 @@
+# Shikon: a lacquer card framed in silver leaf and shikon violet.
+background                = "#0d0a12"
+background-alpha          = 1.0
+text                      = "#e8e3f0"
+border                    = "rgba(d8dae5ff) rgba(8b5cf6ff) rgba(6d28d9ff) rgba(312e81ff) rgba(6d28d9ff) rgba(d8dae5ff) 45deg"
+border-alpha              = 1.0
+scrim                     = "#06040a"
+scrim-alpha               = 0.55
+selected-background       = "#8b5cf6"
+selected-background-alpha = 0.14
+selected-text             = "#d8dae5"
+selected-border           = "rgba(d8dae5ff) rgba(8b5cf6ff) rgba(6d28d9ff) rgba(312e81ff) rgba(6d28d9ff) rgba(d8dae5ff) 45deg"
+selected-border-alpha     = 0.55
